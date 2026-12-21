@@ -26,6 +26,8 @@ export function SmoothScroll({ children }: SmoothScrollProps) {
     const lenis = new Lenis({
       duration: 0.7,
       smoothWheel: true,
+      // Hash links (nav "Baseera", "NutriFit") otherwise don't move: Lenis owns the scroll.
+      anchors: { offset: -80 },
       wheelMultiplier: 1.3,
       touchMultiplier: 1.4,
     })

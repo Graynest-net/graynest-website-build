@@ -32,7 +32,8 @@ export function TeardownPage({ lang, fontClass = "" }: { lang: TeardownLang; fon
 
       <header className={styles.header}>
         <a className={styles.brand} href="/">
-          <img src="/brand/graynest-lockup-light.svg" alt="GrayNest" width={132} height={46} />
+          <img src="/brand/mark-light.png" alt="" width={36} height={36} />
+          <span className={styles.brandName}>GrayNest</span>
         </a>
         <span className={styles.tag}>{copy.tag}</span>
         {other ? (

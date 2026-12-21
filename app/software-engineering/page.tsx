@@ -232,14 +232,6 @@ export default function SoftwareEngineeringPage() {
         <div className="grid-12">
           <Reveal className="col-span-full">
             <div className="cta-stage" data-theme="dark">
-              <MediaSlot
-                id="software.cta.launch"
-                type="image"
-                aspect="16:9"
-                register="system"
-                alt="The GrayNest persona pressing a glowing red launch button on a dark console"
-                className="cta-stage-media"
-              />
               <div className="cta-stage-copy">
                 <h2 className="h2">
                   READY TO

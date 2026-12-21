@@ -26,7 +26,7 @@ const ThemeContext = createContext<ThemeContextValue | null>(null)
  */
 function readDocumentTheme(): ThemeMode {
   if (typeof document === "undefined") {
-    return "light"
+    return "dark"
   }
 
   const attr = document.documentElement.getAttribute("data-theme")
@@ -49,9 +49,18 @@ interface ThemeProviderProps {
  * Sitewide light/dark theme state with localStorage persistence.
  */
 export function ThemeProvider({ children }: ThemeProviderProps) {
-  const [theme, setThemeState] = useState<ThemeMode>(readDocumentTheme)
+  // Start from the server's default (dark) so hydration matches, then adopt the
+  // theme the blocking head script already applied.
+  const [theme, setThemeState] = useState<ThemeMode>("dark")
+  const [ready, setReady] = useState(false)
 
   useEffect(() => {
+    setThemeState(readDocumentTheme())
+    setReady(true)
+  }, [])
+
+  useEffect(() => {
+    if (!ready) return
     applyTheme(theme)
 
     try {
@@ -64,7 +73,7 @@ export function ThemeProvider({ children }: ThemeProviderProps) {
     if (meta) {
       meta.setAttribute("content", theme === "light" ? "#F7F5F1" : "#16161A")
     }
-  }, [theme])
+  }, [theme, ready])
 
   const setTheme = useCallback((next: ThemeMode) => {
     setThemeState(next)

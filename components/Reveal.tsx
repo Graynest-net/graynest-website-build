@@ -21,7 +21,7 @@ export function Reveal({
   children,
   className = "",
   delay = 0,
-  y = 36,
+  y = 14,
   once = true,
 }: RevealProps) {
   const ref = useRef<HTMLDivElement | null>(null)
@@ -47,9 +47,9 @@ export function Reveal({
       {
         opacity: 1,
         y: 0,
-        duration: 0.8,
+        duration: 0.6,
         delay,
-        ease: "expo.out",
+        ease: "power2.out",
         scrollTrigger: {
           trigger: element,
           start: "top 88%",
