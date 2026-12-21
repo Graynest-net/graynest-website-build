@@ -5,14 +5,23 @@ import { EventTracker } from "@/components/EventTracker"
 import { AgentAppShell } from "@/components/agent/AgentAppShell"
 import { PromoBar } from "@/components/PromoBar"
 import { ThemeProvider, themeInitScript } from "@/components/theme/ThemeProvider"
+import { JetBrains_Mono } from "next/font/google"
 import "./globals.css"
+
+const jb = JetBrains_Mono({ subsets: ["latin"], style: ["normal", "italic"], display: "swap", variable: "--font-jb" })
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.graynest.co"),
-  title: "GrayNest – Software House for Web, Mobile & AI Products",
+  title: "GrayNest – AI-First Software House. Makers of Baseera",
   description:
-    "Senior engineers building web and mobile products, backends and internal tools, with AI where it pays off. MVPs in weeks, for startups and businesses.",
+    "An AI-first software house. Senior engineers building web and mobile products, backends and internal tools, and Baseera, our AI SDK for SaaS. MVPs in weeks.",
   alternates: { canonical: "/" },
+  icons: {
+    icon: [
+      { url: "/icon-light.png", media: "(prefers-color-scheme: light)" },
+      { url: "/icon-dark.png", media: "(prefers-color-scheme: dark)" },
+    ],
+  },
 }
 
 // Organization facts for search engines and assistants. Only list what the site states.
@@ -24,7 +33,7 @@ const orgJsonLd = {
       "@id": "https://www.graynest.co/#organization",
       name: "GrayNest",
       url: "https://www.graynest.co",
-      logo: "https://www.graynest.co/icon.png",
+      logo: "https://www.graynest.co/icon-light.png",
       email: "hello@graynest.co",
       description:
         "GrayNest is a software house in Palestine building web and mobile products, backends and internal tools for startups and businesses, with AI where it pays off.",
@@ -72,23 +81,9 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={jb.variable} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
-        <link
-          rel="preload"
-          href="/fonts/Satoshi-Black.woff2"
-          as="font"
-          type="font/woff2"
-          crossOrigin="anonymous"
-        />
-        <link
-          rel="preload"
-          href="/fonts/Satoshi-Regular.woff2"
-          as="font"
-          type="font/woff2"
-          crossOrigin="anonymous"
-        />
       </head>
       <body>
         <script

@@ -56,7 +56,7 @@ function applyMagneticPull(
  * Primary CTA that gently pulls toward the cursor (desktop only).
  */
 export function MagneticButton(props: MagneticButtonProps) {
-  const { children, className = "", strength = 8, event } = props
+  const { children, className = "", strength = 3, event } = props
   const ref = useRef<HTMLAnchorElement | HTMLButtonElement | null>(null)
 
   if (strength < 0 || strength > 24) {

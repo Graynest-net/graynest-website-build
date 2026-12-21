@@ -76,27 +76,26 @@ export function Navigation() {
     >
       <div className="site-nav-inner">
         <Link href="/" className="site-nav-brand">
-          <img
-            src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Dark%20Mode-Jl3dgrEza60F7WftOu1bn9DbKbFDqu.png"
-            alt=""
-            width={28}
-            height={28}
-            className="site-nav-mark"
-            aria-hidden="true"
-          />
+          <img src="/brand/mark-light.png" alt="" width={28} height={28} className="site-nav-mark dark:hidden" aria-hidden="true" />
+          <img src="/brand/mark-dark.png" alt="" width={28} height={28} className="site-nav-mark hidden dark:block" aria-hidden="true" />
           <span className="site-nav-wordmark">GrayNest</span>
         </Link>
 
         <div className="site-nav-center">
           <nav className="site-nav-glass-links" aria-label="Primary">
             <LiquidButton asChild size="default" className="site-nav-link site-nav-glass-btn">
-              <Link href="/#scope">
-                <span className="relative z-10">Plan first</span>
+              <Link href="/#baseera">
+                <span className="relative z-10">Baseera</span>
               </Link>
             </LiquidButton>
             <LiquidButton asChild size="default" className="site-nav-link site-nav-glass-btn">
-              <Link href="/#phase-1">
-                <span className="relative z-10">Ship phase one</span>
+              <Link href="/#work">
+                <span className="relative z-10">NutriFit</span>
+              </Link>
+            </LiquidButton>
+            <LiquidButton asChild size="default" className="site-nav-link site-nav-glass-btn">
+              <Link href="/contact">
+                <span className="relative z-10">Contact</span>
               </Link>
             </LiquidButton>
           </nav>
@@ -133,11 +132,11 @@ export function Navigation() {
         aria-hidden={!menuOpen}
       >
         <div className="mobile-menu-links">
-          <Link href="/#scope" onClick={() => setMenuOpen(false)}>
-            Plan first
+          <Link href="/#baseera" onClick={() => setMenuOpen(false)}>
+            Baseera
           </Link>
-          <Link href="/#phase-1" onClick={() => setMenuOpen(false)}>
-            Ship phase one
+          <Link href="/#work" onClick={() => setMenuOpen(false)}>
+            NutriFit
           </Link>
           <Link href="/contact" onClick={() => setMenuOpen(false)}>
             Start a project

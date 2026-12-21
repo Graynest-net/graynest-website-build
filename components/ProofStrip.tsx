@@ -3,7 +3,10 @@ import { CoreGlow } from "@/components/CoreGlow"
 import { MediaSlot } from "@/components/MediaSlot"
 
 const BODY =
-  "A nutrition product built end to end: a web app where nutritionists run consultations, a mobile app where their clients follow the plan in Arabic or English, AI and MCP built into both, and a reception agent answering on WhatsApp."
+  "A web app where nutritionists run consultations, a mobile app where their clients follow the plan in Arabic or English, and a reception agent answering on WhatsApp."
+
+const AI_BODY =
+  "AI is built into the product and operates the clinic. It summarizes documents, reviews encounters, and checks programs and patients for contradictions."
 
 const SHOTS = [
   {
@@ -29,14 +32,15 @@ export function ProofStrip() {
       <div className="grid-12">
         <Reveal className="col-span-full">
           <p className="micro mb-6 flex items-center gap-3">
-            <CoreGlow size={12} /> SHIPPED
+            <CoreGlow size={12} /> A GRAYNEST PRODUCT
           </p>
           <h2 className="h2">
             NUTRIFIT,
             <br />
-            <span className="accent-word">built end to end.</span>
+            <span className="accent-word">our AI clinic platform.</span>
           </h2>
           <p className="body-lg mt-8 max-w-[60ch]">{BODY}</p>
+          <p className="body-lg mt-4 max-w-[60ch]">{AI_BODY}</p>
         </Reveal>
 
         {SHOTS.map((shot, index) => (
