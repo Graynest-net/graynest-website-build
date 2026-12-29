@@ -5,27 +5,27 @@ import Link from "next/link"
 const STEPS = [
   {
     title: "Knows the record",
-    body: "Your screen declares the invoice, shipment, contract or case it is about: its fields, its checks and its finish action.",
+    body: "Fields, checks and finish action declared per record.",
   },
   {
     title: "Checks continuously",
-    body: "Every change re-runs the checks, ranked blocking, warning or info. Your code covers the rules. AI covers what rules can't, grounded in your policies.",
+    body: "Checks re-run on every change: blocking, warning, info. Code for rules, AI for the rest.",
   },
   {
     title: "Speaks up only when it matters",
-    body: "A notice appears when the user is idle, never mid-typing. Blocking issues first, one at a time, with the fix as the main action.",
+    body: "Notices only when the user is idle. Blocking first, one at a time.",
   },
   {
     title: "Fixes in place",
-    body: "Baseera focuses the field in your own form and prefills a draft. The user approves or rejects it right there.",
+    body: "Focuses the field in your form, prefills a draft. User approves or rejects.",
   },
   {
     title: "Guards the finish",
-    body: "Finish stays blocked while blocking issues are open. Overriding needs a written reason, and your server enforces it too.",
+    body: "Finish blocked while issues are open. Override needs a reason, enforced server-side.",
   },
   {
     title: "Leaves a trail",
-    body: "Every flag, fix, approval and override is recorded, so any finished record can be audited.",
+    body: "Every flag, fix, approval and override is recorded.",
   },
 ] as const
 
@@ -44,20 +44,18 @@ export function BaseeraSection() {
           <div className="flex items-center justify-between border-t-2 border-current pt-3 text-sm font-medium">
             <span className="flex items-center gap-3">
               <img src="/brand/baseera-mark-light.png" alt="" width={28} height={28} className="h-7 w-7" />
-              Baseera.ai
+              Baseera.dev
             </span>
             <span className="text-[var(--gn-text-2)]">Early access</span>
           </div>
         </Reveal>
 
         <Reveal className="col-span-full md:col-span-7 mt-10">
-          <p className="micro mb-6">IMMERSIVE INTELLIGENCE MODE</p>
           <h2 className="max-w-[16ch] text-[clamp(34px,4.8vw,76px)] font-bold leading-[0.98] tracking-[-0.04em]">
             No record gets finished with a known mistake<span className="text-[var(--gn-red)]">.</span>
           </h2>
           <p className="body-lg mt-8">
-            Baseera (بصيرة, &ldquo;insight&rdquo;) is our AI kit for SaaS. In immersive mode it works inside the record
-            your user is editing: it checks as they go, fixes in your own form, and guards the finish.
+            Baseera (بصيرة, &ldquo;insight&rdquo;) is our AI kit for SaaS. It checks the record your user is editing, fixes it in your form, and guards the finish.
           </p>
         </Reveal>
 
@@ -100,7 +98,8 @@ export function BaseeraSection() {
             Join early access &rarr;
           </Link>
           <p className="mt-6 text-sm text-[var(--gn-text-2)]">
-            More at <a href="https://baseera.dev" target="_blank" rel="noopener" className="underline underline-offset-4">baseera.dev</a>.
+            Baseera Operations is a separate preview for farms and factories, started with a 6-week pilot.{" "}
+            <a href="https://baseera.dev/en/operations" target="_blank" rel="noopener" data-event="cta_baseera_ops" className="underline underline-offset-4">See the walkthrough</a>.
           </p>
         </Reveal>
       </div>

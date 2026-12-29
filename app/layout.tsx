@@ -7,6 +7,7 @@ import { PromoBar } from "@/components/PromoBar"
 import { ThemeProvider, themeInitScript } from "@/components/theme/ThemeProvider"
 import { JetBrains_Mono } from "next/font/google"
 import "./globals.css"
+import "./flat.css"
 
 const jb = JetBrains_Mono({ subsets: ["latin"], style: ["normal", "italic"], display: "swap", variable: "--font-jb" })
 

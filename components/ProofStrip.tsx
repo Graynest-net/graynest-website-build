@@ -3,10 +3,10 @@ import { CoreGlow } from "@/components/CoreGlow"
 import { MediaSlot } from "@/components/MediaSlot"
 
 const BODY =
-  "A web app where nutritionists run consultations, a mobile app where their clients follow the plan in Arabic or English, and a reception agent answering on WhatsApp."
+  "Web app for nutritionists. Mobile app for clients, Arabic and English. WhatsApp reception agent."
 
 const AI_BODY =
-  "AI is built into the product and operates the clinic. It summarizes documents, reviews encounters, and checks programs and patients for contradictions."
+  "AI summarizes documents, reviews encounters, and flags contradictions in programs and patients."
 
 const SHOTS = [
   {
@@ -31,9 +31,6 @@ export function ProofStrip() {
     <section id="work" className="section-padding relative overflow-hidden border-t border-[var(--gn-line)]">
       <div className="grid-12">
         <Reveal className="col-span-full">
-          <p className="micro mb-6 flex items-center gap-3">
-            <CoreGlow size={12} /> A GRAYNEST PRODUCT
-          </p>
           <h2 className="h2">
             NUTRIFIT,
             <br />
