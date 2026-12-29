@@ -1,6 +1,6 @@
 ---
 name: GrayNest
-description: A charcoal projection room where one ember of red marks the work in progress.
+description: A charcoal engineering room where one ember of red marks the work in progress. An AI-first software house, set in JetBrains Mono.
 colors:
   ember: "#ea2e00"
   ember-hot: "#ff4a1c"
@@ -22,43 +22,49 @@ colors:
   on-ember: "#fafafa"
 typography:
   display:
-    fontFamily: "Satoshi, Avenir Next, Segoe UI, sans-serif"
+    fontFamily: "JetBrains Mono, ui-monospace, SF Mono, Menlo, monospace"
     fontSize: "clamp(48px, 8.4vw, 168px)"
     fontWeight: 900
     lineHeight: 0.9
     letterSpacing: "-0.025em"
   accent:
-    fontFamily: "Satoshi, Avenir Next, Segoe UI, sans-serif"
+    fontFamily: "JetBrains Mono, ui-monospace, SF Mono, Menlo, monospace"
     fontSize: "inherit"
     fontWeight: 300
     lineHeight: 0.9
     letterSpacing: "-0.02em"
   headline:
-    fontFamily: "Satoshi, Avenir Next, Segoe UI, sans-serif"
+    fontFamily: "JetBrains Mono, ui-monospace, SF Mono, Menlo, monospace"
     fontSize: "clamp(28px, 3.4vw, 52px)"
     fontWeight: 800
     lineHeight: 1.02
     letterSpacing: "-0.025em"
-  title:
+  wordmark:
     fontFamily: "Satoshi, Avenir Next, Segoe UI, sans-serif"
+    fontSize: "clamp(17px, 1.7vw, 21px)"
+    fontWeight: 700
+    lineHeight: 1
+    letterSpacing: "0"
+  title:
+    fontFamily: "JetBrains Mono, ui-monospace, SF Mono, Menlo, monospace"
     fontSize: "clamp(22px, 2vw, 32px)"
     fontWeight: 700
     lineHeight: 1.15
     letterSpacing: "normal"
   body:
-    fontFamily: "Satoshi, Avenir Next, Segoe UI, sans-serif"
+    fontFamily: "JetBrains Mono, ui-monospace, SF Mono, Menlo, monospace"
     fontSize: "17px"
     fontWeight: 400
     lineHeight: 1.6
     letterSpacing: "normal"
   body-lead:
-    fontFamily: "Satoshi, Avenir Next, Segoe UI, sans-serif"
+    fontFamily: "JetBrains Mono, ui-monospace, SF Mono, Menlo, monospace"
     fontSize: "20px"
     fontWeight: 400
     lineHeight: 1.55
     letterSpacing: "normal"
   label:
-    fontFamily: "Satoshi, Avenir Next, Segoe UI, sans-serif"
+    fontFamily: "JetBrains Mono, ui-monospace, SF Mono, Menlo, monospace"
     fontSize: "12px"
     fontWeight: 500
     lineHeight: 1.4
@@ -123,6 +129,14 @@ components:
 ---
 
 # Design System: GrayNest
+
+## 2026-11 Direction: AI-first software house
+
+- **Type:** JetBrains Mono everywhere (`--font-jb`, loaded with `next/font`; Satoshi and Outfit are retired from homepage body and headings). Satoshi stays for exactly two jobs: the "GrayNest" wordmark beside the logo mark (nav, marketing pages) and the body of the teardown and clinics sales pages. Display is 700 max, tracked `-0.04em`; body is 15px/1.7 because mono runs wide.
+- **Motif:** the code window (`.code-window`): a filename bar with one ember dot over a charcoal pane. Product and use-case ideas are shown as small code or log snippets, not stock imagery.
+- **Carousels:** `Carousel` (native scroll-snap, two round buttons, no autoplay). Used for the Baseera feature showcase and Use Cases.
+- **Motion is quieter:** Reveal travels 14px over 0.6s (`power2.out`), magnetic pull is 3px, hover changes are border colour only. Autoplaying or looping motion is not allowed in carousels.
+- **Message:** the site says "AI-first software house" and names **Baseera** (بصيرة, baseera.dev) as the main product. Baseera is pre-release: say "early access", never imply customers, metrics or a live product.
 
 ## Overview
 

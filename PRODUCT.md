@@ -14,6 +14,8 @@ Primary, in order of who the site must win:
 2. **Regional and Gulf businesses.** Arabic-speaking companies beyond Palestine, drawn by a senior team in the same time zone that builds bilingual (Arabic and English) products.
 3. **International / Western clients.** English-first companies buying software engineering and AI work.
 
+**Decision, 2026-11-11 (supersedes the one below on positioning):** GrayNest is an AI-first software house and Baseera (baseera.dev, an AI SDK for SaaS, early access) is its main product. The homepage says both explicitly. Baseera claims come only from the GNA project in Linear; it is pre-release, so no customers or metrics.
+
 **Decision, 2026-10-02:** GrayNest is a software house, not an AI-agent service. The `/ai-agents` page and the agents service row were removed, and the homepage promo bar now advertises the free app teardown instead of the clinics agent; `/ai-agents` redirects to `/software-engineering`. The clinics one-pager (`/clinics/…`) stays live as a direct-link sales sheet only (not linked from the site, not in the sitemap). The "Ask GrayNest" assistant stays as a site helper, never as a product demo or "try the agent" call to action.
 
 ## Product Purpose
