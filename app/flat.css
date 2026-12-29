@@ -109,8 +109,8 @@ body::after {
 /* Square corners everywhere. */
 *, ::before, ::after { border-radius: 0 !important; }
 
-/* Hero sizes to its content; no full-height void. */
-.hero-section { min-height: 0 !important; align-items: center; padding-bottom: clamp(56px, 8vh, 96px); }
+/* Hero is at least one screen high, content centered. */
+.hero-section { min-height: 100svh !important; align-items: center; padding-bottom: clamp(56px, 8vh, 96px); }
 
 /* Promo bar: solid chips, readable on the red strip. */
 .gn-promo-badge { background: #fff !important; color: #b32400 !important; font-size: 0.75rem !important; box-shadow: none !important; }
