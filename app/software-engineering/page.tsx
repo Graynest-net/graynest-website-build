@@ -6,7 +6,6 @@ import { CoreGlow } from "@/components/CoreGlow"
 import { Reveal } from "@/components/Reveal"
 import { AnimatedSpine } from "@/components/AnimatedSpine"
 import { MagneticButton } from "@/components/MagneticButton"
-import { MediaSlot } from "@/components/MediaSlot"
 import { Icon } from "@/components/Icon"
 import Link from "next/link"
 
@@ -205,16 +204,8 @@ export default function SoftwareEngineeringPage() {
               className="col-span-full md:col-span-6 lg:col-span-4"
               delay={index * 0.1}
             >
-              <article className="feature-card h-full p-0 overflow-hidden">
-                <MediaSlot
-                  id={uc.mediaId}
-                  type="image"
-                  aspect="4:5"
-                  register="world"
-                  alt={uc.alt}
-                  className="w-full"
-                />
-                <div className="p-6">
+              <article className="feature-card h-full">
+                <div>
                   <p className="micro mb-3">{uc.eyebrow}</p>
                   <h3 className="h3 mb-2">{uc.title}</h3>
                   <p className="body text-[var(--gn-text-secondary)]">{uc.body}</p>

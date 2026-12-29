@@ -1,0 +1,121 @@
+/*
+ * Flat system (trial). Imported after globals.css; delete the import in layout.tsx to revert.
+ * Rules: solid fills, 1px hairlines, no blur, no shadow, no glow, no grain, no gradients.
+ * Depth comes from surface tone and borders only. One ember, solid.
+ */
+
+:root,
+[data-theme="dark"] {
+  --gn-red: #d42a00; /* white text on it: 5.1:1 (was 4.3:1) */
+  --gn-red-hot: #d42a00;
+  --gn-red-glow: transparent;
+  --gn-red-haze: transparent;
+
+  --gn-glass-bg: #1b1b1f;
+  --gn-glass-fill: #1b1b1f;
+  --gn-glass-fill-strong: #202024;
+  --gn-glass-border: rgba(255, 255, 255, 0.14);
+  --gn-glass-border-hover: rgba(255, 255, 255, 0.4);
+  --gn-glass-highlight: 0 0 #0000;
+  --gn-glass-shadow: 0 0 #0000;
+  --gn-glass-blur: 0px;
+  --gn-nav-glass: #111114;
+  --gn-drawer-bg: #16161a;
+  --gn-ambient: none;
+  --gn-hero-veil: rgba(17, 17, 20, 0.62);
+  --gn-card-veil: rgba(17, 17, 20, 0.7);
+  --gn-overlay-soft: rgba(17, 17, 20, 0.7);
+  --gn-grain-opacity: 0;
+  --gn-shadow: transparent;
+  --gn-media-system: #1b1b1f;
+  --gn-media-world: #1b1b1f;
+  --gn-door-a: #1b1b1f;
+  --gn-door-b: #1b1b1f;
+  --gn-text-3: rgba(250, 250, 250, 0.55); /* secondary labels were 4.0:1 */
+}
+
+[data-theme="light"] {
+  --gn-red: #d42a00;
+  --gn-red-hot: #d42a00;
+  --gn-red-glow: transparent;
+  --gn-red-haze: transparent;
+
+  --gn-glass-bg: #ffffff;
+  --gn-glass-fill: #ffffff;
+  --gn-glass-fill-strong: #ffffff;
+  --gn-glass-border: rgba(22, 22, 26, 0.16);
+  --gn-glass-border-hover: rgba(22, 22, 26, 0.45);
+  --gn-glass-highlight: 0 0 #0000;
+  --gn-glass-shadow: 0 0 #0000;
+  --gn-glass-blur: 0px;
+  --gn-nav-glass: #f7f5f1;
+  --gn-drawer-bg: #faf9f6;
+  --gn-ambient: none;
+  --gn-hero-veil: rgba(247, 245, 241, 0.7);
+  --gn-card-veil: rgba(247, 245, 241, 0.8);
+  --gn-overlay-soft: rgba(247, 245, 241, 0.8);
+  --gn-grain-opacity: 0;
+  --gn-shadow: transparent;
+  --gn-media-system: #f0ece6;
+  --gn-media-world: #f3f0ea;
+  --gn-door-a: #f0ece6;
+  --gn-door-b: #f0ece6;
+  --gn-text-3: rgba(22, 22, 26, 0.62); /* was 2.95:1 on white */
+}
+
+/* No blur, shadow or glow anywhere. Focus rings keep theirs. */
+*,
+*::before,
+*::after {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  text-shadow: none !important;
+}
+*:not(:focus-visible):not(input):not(textarea) {
+  box-shadow: none !important;
+}
+
+/* Fixed ambient and grain layers off. */
+body::before,
+body::after {
+  display: none !important;
+}
+
+/* Solid buttons and promo bar. */
+.gn-promo,
+.btn-primary {
+  background-image: none !important;
+}
+.gn-promo {
+  background-color: var(--gn-red) !important;
+}
+
+/* Surfaces: hairline, square. */
+.cta-stage,
+.process-film,
+.media-slot {
+  border-radius: 0 !important;
+}
+
+/* Section dividers instead of floating cards. */
+.section-padding + .section-padding {
+  border-top: 1px solid var(--gn-line);
+}
+
+.cta-stage {
+  min-height: 0;
+}
+
+/* Square corners everywhere. */
+*, ::before, ::after { border-radius: 0 !important; }
+
+/* Hero sizes to its content; no full-height void. */
+.hero-section { min-height: 0 !important; align-items: center; padding-bottom: clamp(56px, 8vh, 96px); }
+
+/* Promo bar: solid chips, readable on the red strip. */
+.gn-promo-badge { background: #fff !important; color: #b32400 !important; font-size: 0.75rem !important; box-shadow: none !important; }
+.gn-promo-cta { background: #fff !important; color: #b32400 !important; box-shadow: none !important; }
+.gn-promo-link:hover .gn-promo-cta { background: #f2f2f2 !important; }
+
+/* No one-word last lines. */
+p, dd, li { text-wrap: pretty; }

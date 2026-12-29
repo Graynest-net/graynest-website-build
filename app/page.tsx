@@ -3,11 +3,9 @@ import { Navigation } from "@/components/Navigation"
 import { Footer } from "@/components/Footer"
 import { Reveal } from "@/components/Reveal"
 import { MagneticButton } from "@/components/MagneticButton"
-import { CoreGlow } from "@/components/CoreGlow"
 import { Icon } from "@/components/Icon"
-import { HeroFilm } from "@/components/HeroFilm"
+import { ProofBand } from "@/components/ProofBand"
 import { BaseeraSection } from "@/components/BaseeraSection"
-import { BaseeraOperations } from "@/components/BaseeraOperations"
 
 export default function Home() {
   return (
@@ -15,38 +13,33 @@ export default function Home() {
       <Navigation />
 
       {/* ── Hero ── */}
-      <section className="hero-section hero-with-film relative overflow-hidden">
-        <HeroFilm />
-
+      <section className="hero-section relative overflow-hidden">
         <div className="grid-12 relative z-10">
-          <div className="col-span-full lg:col-span-7 hero-copy">
-            <p className="micro flex items-center gap-3">
-              <CoreGlow size={12} /> AI-FIRST SOFTWARE HOUSE · MAKERS OF BASEERA
-            </p>
+          <div className="col-span-full hero-copy mx-auto flex flex-col items-center text-center">
             <h1 className="hero-title">
               <span className="display-line">
-                <span className="hero-normal">We are AI-first.</span>
+                <span className="hero-normal">We build software</span>
               </span>
               <span className="display-line">
-                <span className="hero-soft">We build software</span>{" "}
-                <span className="accent-word hero-thin">that ships in weeks.</span>
+                <span className="hero-normal">that ships in weeks<span className="text-[var(--gn-red)]">.</span></span>
               </span>
             </h1>
-            <p className="body-lg mt-8 max-w-[54ch]">
-              We are an AI-first software house: web and mobile apps, backends and internal tools, built by senior engineers with AI at the core. Our main product is Baseera, an AI SDK for SaaS.
+            <p className="body-lg mt-8 max-w-[54ch] mx-auto">
+              GrayNest is a software house. Web and mobile apps, backends, internal tools, with senior engineers and AI at the core. We also make Baseera, an AI kit for SaaS.
             </p>
-            <div className="flex flex-col sm:flex-row flex-wrap gap-4 mt-10">
+            <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mt-10 w-full sm:w-auto">
               <MagneticButton href="/contact" event="cta_project">
                 Start a project <Icon name="arrow-right" />
               </MagneticButton>
               <a href="#baseera" className="btn-glass">Meet Baseera</a>
             </div>
           </div>
+
         </div>
       </section>
 
+      <ProofBand />
       <BaseeraSection />
-      <BaseeraOperations />
       <ProofStrip />
 
       {/* ── CTA ── */}
